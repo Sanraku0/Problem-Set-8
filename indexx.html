@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <h1>My Learning Dashboard</h1>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#progress">Progress</a>
+            <a href="#goals">Goals</a>
+            <a href="#interactive">Interactive</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="box" id="about">
+            <h2>About Me</h2>
+            <p><strong>Name:</strong> Juma-Akhunov Amir</p>
+            <p><strong>Age:</strong> 17</p>
+            <p><strong>Course:</strong> Computer Science 50</p>
+            <p><strong>Description:</strong> I am learning web development and programming</p>
+        </div>
+
+        <div class="box premium" id="progress">
+            <h2>My Learning Progress</h2>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Status</th>
+                    <th>Progress</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Completed</td>
+                    <td>99%</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>In Progress</td>
+                    <td>99%</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>In Progress</td>
+                    <td>99%</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>In Progress</td>
+                    <td>99%</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="box" id="goals">
+            <h2>My Goals</h2>
+            <ul>
+                <li>To continue in the same vein</li>
+                <li>Improve all skills</li>
+                <li>Build more projects</li>
+            </ul>
+            <h3>Next steps</h3>
+            <ol>
+                <li>Finish Problem Set 8.</li>
+                <li>Publish the project on <a href="https://github.com/Sanraku0" target="_blank">GitHub</a>.</li>
+            </ol>
+        </div>
+
+        <div class="box" id="interactive">
+            <h2 id="welcomeMessage">Welcome to My Dashboard!</h2>
+            <button id="showButton">Show My Profile</button>
+            <button id="progressButton">Show Learning Progress</button>
+            <div id="profileInfo"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Juma-Akhunov Amir</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
